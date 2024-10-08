@@ -1,3 +1,5 @@
+# Unofficial IMAP Protocol Wiki
+
  * [[About this wiki|About]]
  * [IMAP Protocol mailing list](https://mailman12.u.washington.edu/mailman/listinfo/imap-protocol)
  * [[Specifications and server support|Specs]]

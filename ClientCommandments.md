@@ -1,5 +1,6 @@
-           Ten Commandments of How to Write an IMAP client
-                             Mark Crispin
+# Ten Commandments of How to Write an IMAP client
+
+by Mark Crispin
 
 [I wrote this tongue-in-cheek, but there's a lot here that people who
  build IMAP clients should take careful note.  Most existing clients

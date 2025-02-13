@@ -101,6 +101,14 @@ IMAP extensions and server support:
 | 8474 | [IMAP Extension for Object Identifiers](https://www.rfc-editor.org/rfc/rfc8474.txt) | OBJECTID | no | no | no | no | no | no | no | v3.6 | no | no | no | no | no | no | no | no | no | no | no | no |
 | 8508 | [IMAP REPLACE Extension](https://www.rfc-editor.org/rfc/rfc8508.txt) | REPLACE | no | no | no | no | no | no | no | v3.10 | no | no | no | no | no | no | no | no | no | no | no | no |
 | 8514 | [Internet Message Access Protocol (IMAP) - SAVEDATE Extension](https://www.rfc-editor.org/rfc/rfc8514.txt) | SAVEDATE | no | no | no | no | no | no | no | v3.6 | no | 2.3.11 | no | no | no | no | no | no | no | no | no | no |
+| 8970 | [IMAP4 Extension: Message Preview Generation](https://www.rfc-editor.org/rfc/rfc8970.txt) | PREVIEW | no | no | no | no | no | no | no | no | no | 2.3.15 | no | no | no | no | no | no | no | no | no | no |
+| 9208 | [IMAP QUOTA Extension](https://www.rfc-editor.org/rfc/rfc9208.txt) | QUOTA= | no | no | no | no | no | no | no | no | no | no | no | no | no | no | no | no | no | no | no | no |
+| 9208 | [IMAP QUOTA Extension](https://www.rfc-editor.org/rfc/rfc9208.txt) | QUOTASET | no | no | no | no | no | no | no | no | no | no | no | no | no | no | no | no | no | no | no | no |
+| 9394 | [IMAP PARTIAL Extension for Paged SEARCH and FETCH](https://www.rfc-editor.org/rfc/rfc9394.txt) | PARTIAL | no | no | no | no | no | no | no | no | no | no | no | no | no | no | no | no | no | no | no | no |
+| 9585 | [IMAP Response Code for Command Progress Notifications](https://www.rfc-editor.org/rfc/rfc9585.txt) | INPROGRESS | no | no | no | no | no | no | no | no | no | 2.4.0 | no | no | no | no | no | no | no | no | no | no |
+| 9586 | [IMAP Extension for Using and Returning Unique Identifiers (UIDs) Only](https://www.rfc-editor.org/rfc/rfc9586.txt) | UIDONLY | no | no | no | no | no | no | no | no | no | no | no | no | no | no | no | no | no | no | no | no |
+| 9590 | [IMAP Extension for Returning Mailbox METADATA in Extended LIST](https://www.rfc-editor.org/rfc/rfc9590.txt) | LIST-METADATA | no | no | no | no | no | no | no | no | no | no | no | no | no | no | no | no | no | no | no | no |
+| 9698 | [The JMAPACCESS Extension for IMAP](https://www.rfc-editor.org/rfc/rfc9698.txt) | JMAPACCESS | no | no | no | no | no | no | no | no | no | no | no | no | no | no | no | no | no | no | no | no |
 
 [](https://www.rfc-editor.org/info/rfc8438)
 
